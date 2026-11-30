@@ -101,7 +101,6 @@ function chmodTree(path: string): void {
     }
   }
 }
-chmodSync(out, 0o755);
 chmodTree(out);
 
 process.stdout.write(
